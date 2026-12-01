@@ -614,4 +614,16 @@ export const stations = [
     refundUrl: false,
     updatedAt: '2026-08-03',
   },
+  {
+    id: 'skyapi',
+    name: 'SkyAPI',
+    homepage: 'https://api.skyapi.asia',
+    i18nNames: { 'zh-CN': 'SKY小站' },
+    system: 'new-api',
+    supportsInvoice: false,
+    statusUrl: 'https://uptime.skyapi.asia/status/skyapi',
+    privacyUrl: false,
+    refundUrl: false,
+    updatedAt: '2026-12-01',
+  },
 ] as const satisfies readonly Station[]
