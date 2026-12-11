@@ -614,4 +614,17 @@ export const stations = [
     refundUrl: false,
     updatedAt: '2026-08-03',
   },
+  {
+    id: 'ycore-api',
+    name: 'ycore-api',
+    homepage: 'https://sub.nyoru.com',
+    system: 'sub2api',
+    openedAt: '2026-10',
+    supportsInvoice: false,
+    supportsCorporateTransfer: false,
+    statusUrl: 'https://status.nyoru.com/',
+    privacyUrl: false,
+    refundUrl: false,
+    updatedAt: '2026-12-11',
+  },
 ] as const satisfies readonly Station[]
