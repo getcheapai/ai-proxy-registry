@@ -614,4 +614,17 @@ export const stations = [
     refundUrl: false,
     updatedAt: '2026-08-03',
   },
+  {
+    id: 'otterapi',
+    name: 'OtterAPI',
+    homepage: 'https://otterapi.top',
+    system: 'sub2api',
+    openedAt: '2026-11',
+    supportsInvoice: false,
+    supportsCorporateTransfer: false,
+    statusUrl: 'https://otterapi.top/monitor',
+    privacyUrl: false,
+    refundUrl: false,
+    updatedAt: '2026-12-15',
+  },
 ] as const satisfies readonly Station[]
